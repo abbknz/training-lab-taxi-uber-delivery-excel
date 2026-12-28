@@ -60,38 +60,40 @@ flowchart LR
 
 ## Videos
 
-The course has 28 videos in simple English. The links will be here when the videos are on YouTube.
+The course has 28 videos in simple English. [Open the playlist on YouTube](https://www.youtube.com/playlist?list=PLfEzR5yJFcIM).
 
-| Video | Subject |
-|---|---|
-| 1 | Taxi Driver GST and QST in Excel |
-| 2 | Quick Method GST and QST in Excel |
-| 3 | Excel Check Boxes and IF Messages |
-| 4 | Taxi Income in Excel with SUMIFS |
-| 5 | Taxi Driver Expenses in Excel |
-| 6 | Mileage and Car Expenses in Excel |
-| 7 | CCA on a Taxi in Excel, Class 16 |
-| 8 | First Year of a Taxi: CCA and GST Back |
-| 9 | T2125 for a Taxi Driver in Excel |
-| 10 | TP-80 and Taxi Dues in Excel |
-| 11 | How Much Tax to Save: QPP and QPIP |
-| 12 | Income Tax Brackets in Excel |
-| 13 | Find Mistakes in Excel with COUNTIF |
-| 14 | I Started This Year: CCA and Instalments |
-| 15 | Uber Driver GST and QST in Excel |
-| 16 | Taxi and Uber on One GST/QST Return |
-| 17 | Lyft Driver GST and QST in Excel |
-| 18 | Uber Eats Taxes: GST on Deliveries |
-| 19 | Uber and Uber Eats: Two T2125 Forms |
-| 20 | The $30,000 GST Limit for Deliveries |
-| 21 | DoorDash Taxes: the Tax Is Inside |
-| 22 | Skip and Instacart Taxes in Excel |
-| 23 | Quick Method: Yes or No? |
-| 24 | CCA Class 10, 10.1 or 16 for My Car? |
-| 25 | CCA 30% on a Car, Price Limit 2026 |
-| 26 | Leased Car, Car Loan or Bike |
-| 27 | Excel Home Page with Links |
-| 28 | File the Return and Lock the Excel |
+One new video opens every day at 3:00 PM (Montréal time), from December 27, 2026 to January 23, 2027. Before its date, a link shows "private video".
+
+| Video | Subject | Opens on |
+|---|---|---|
+| 1 | [Taxi Driver GST and QST in Excel](https://youtu.be/rkOc-vIlfiI) | Dec 27, 2026 |
+| 2 | [Quick Method GST and QST in Excel](https://youtu.be/0oPbNKbexuA) | Dec 28, 2026 |
+| 3 | [Excel Check Boxes and IF Messages](https://youtu.be/wMVQTwHe2xc) | Dec 29, 2026 |
+| 4 | [Taxi Income in Excel with SUMIFS](https://youtu.be/MikS5ewvEt8) | Dec 30, 2026 |
+| 5 | [Taxi Driver Expenses in Excel](https://youtu.be/F1-nx7vz-E0) | Dec 31, 2026 |
+| 6 | [Mileage and Car Expenses in Excel](https://youtu.be/qLIoXNnmiIE) | Jan 1, 2027 |
+| 7 | [CCA on a Taxi in Excel, Class 16](https://youtu.be/EJsz-9poFlA) | Jan 2, 2027 |
+| 8 | [First Year of a Taxi: CCA and GST Back](https://youtu.be/Fd2MBP6geLw) | Jan 3, 2027 |
+| 9 | [T2125 for a Taxi Driver in Excel](https://youtu.be/VXAKF56mK2s) | Jan 4, 2027 |
+| 10 | [TP-80 and Taxi Dues in Excel](https://youtu.be/j_HW0Nhu38E) | Jan 5, 2027 |
+| 11 | [How Much Tax to Save: QPP and QPIP](https://youtu.be/6x4SZVuxuuQ) | Jan 6, 2027 |
+| 12 | [Income Tax Brackets in Excel](https://youtu.be/doVcjkJVJvw) | Jan 7, 2027 |
+| 13 | [Find Mistakes in Excel with COUNTIF](https://youtu.be/dmzojQD2qPw) | Jan 8, 2027 |
+| 14 | [I Started This Year: CCA and Instalments](https://youtu.be/xTTBdEUefbI) | Jan 9, 2027 |
+| 15 | [Uber Driver GST and QST in Excel](https://youtu.be/JTS8kv6huLo) | Jan 10, 2027 |
+| 16 | [Taxi and Uber on One GST/QST Return](https://youtu.be/qq1Zkr2i_3E) | Jan 11, 2027 |
+| 17 | [Lyft Driver GST and QST in Excel](https://youtu.be/80hk8M8pQ-A) | Jan 12, 2027 |
+| 18 | [Uber Eats Taxes: GST on Deliveries](https://youtu.be/xbYD8N1e2rA) | Jan 13, 2027 |
+| 19 | [Uber and Uber Eats: Two T2125 Forms](https://youtu.be/fzTifq-Xy5Q) | Jan 14, 2027 |
+| 20 | [The $30,000 GST Limit for Deliveries](https://youtu.be/8ebZRBVOtIc) | Jan 15, 2027 |
+| 21 | [DoorDash Taxes: the Tax Is Inside](https://youtu.be/T1tBJsOR0fM) | Jan 16, 2027 |
+| 22 | [Skip and Instacart Taxes in Excel](https://youtu.be/CW6hynSqSDI) | Jan 17, 2027 |
+| 23 | [Quick Method: Yes or No?](https://youtu.be/D9ujiTkPBXg) | Jan 18, 2027 |
+| 24 | [CCA Class 10, 10.1 or 16 for My Car?](https://youtu.be/TJmeiEB85jc) | Jan 19, 2027 |
+| 25 | [CCA 30% on a Car, Price Limit 2026](https://youtu.be/3BRYmfrSnaA) | Jan 20, 2027 |
+| 26 | [Leased Car, Car Loan or Bike](https://youtu.be/Q1kbytFydNw) | Jan 21, 2027 |
+| 27 | [Excel Home Page with Links](https://youtu.be/3B12ArTOGwI) | Jan 22, 2027 |
+| 28 | [File the Return and Lock the Excel](https://youtu.be/Ne4i-SSq1C4) | Jan 23, 2027 |
 
 ## Files
 
